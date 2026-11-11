@@ -97,7 +97,7 @@ class _AcademicDashboardScreenState extends State<AcademicDashboardScreen> {
                 const HeaderBanner(),
                 const SizedBox(height: 16),
                 Text(
-                  'Mata Kuliah Semester 5 (${_courses.length} Terdaftar)',
+                  'Mata Kuliah Semester 3 (${_courses.length} Terdaftar)',
                   style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 12),
